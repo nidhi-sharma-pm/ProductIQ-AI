@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 230 42" role="img" aria-label="ProductIQ AI">
+  <rect x="1" y="3" width="36" height="36" rx="10" fill="#0F172A"/>
+  <path d="M11 27V19M19 27V13M27 27V16" stroke="#5EEAD4" stroke-width="3" stroke-linecap="round"/>
+  <text x="47" y="29" fill="#0F172A" font-family="Arial,sans-serif" font-size="24" font-weight="700" letter-spacing="-1">ProductIQ</text>
+  <text x="165" y="28" fill="#0F766E" font-family="Arial,sans-serif" font-size="16" font-weight="700">AI</text>
+</svg>

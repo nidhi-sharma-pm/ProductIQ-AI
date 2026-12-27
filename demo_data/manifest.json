@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "origin": "Hand-authored synthetic examples. No private or real customer data was used.",
+  "datasets": {
+    "complaints_cleaned.csv": {
+      "rows": 96,
+      "columns": 35,
+      "sha256": "23d52297813a763939450ff2de188d493515f5341e1f89e9bc7a2e79ec4e4278"
+    },
+    "queries_cleaned.csv": {
+      "rows": 24,
+      "columns": 24,
+      "sha256": "9efd0b450fb8a5e3656690a6c6f3975bc59a0937553dab5c1c3a54035deb31b1"
+    }
+  }
+}

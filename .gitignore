@@ -1,0 +1,67 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Local environment variables and API credentials
+.env
+.env.*
+!.env.example
+credentials.json
+credentials.*.json
+service-account*.json
+service_account*.json
+secrets.json
+secrets.yaml
+secrets.yml
+*.pem
+*.key
+
+# Streamlit secrets (including environment-specific copies)
+.streamlit/secrets.toml
+.streamlit/secrets.*.toml
+
+# Customer data: keep datasets local, including processed copies
+data/**
+!data/raw/
+!data/processed/
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# Explicit opportunity/PRD downloads may contain customer evidence
+productiq_opportunities*.json
+productiq_opportunities*.csv
+productiq_prd_inputs*.json
+productiq_prd*.json
+productiq_prd*.md
+productiq_prd*.docx
+
+# Local/editor/OS/private working material (never part of the public demo)
+.DS_Store
+.idea/
+.vscode/
+.agents/
+.codex/
+.aws/
+attachments/
+exports/
+private/
+*.log
+*.sqlite
+*.sqlite3
+*.db
+*.db-journal
+.coverage
+htmlcov/
+.pytest_cache/
+
+# Reports derived from the original local customer datasets
+/docs/eda_report.md
+/docs/eda_banking77_report.md
+/docs/data_cleaning_report.md
